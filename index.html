@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Simple Average Finder</title>
+    <script type="py" src="main.py"></script>
+</head>
+
+<body class="container mt-4" >
+    <div class="text-center bg-primary text-white p-2 rounded">
+        <h1 id="average_grade">Find Your Average Here!</h1>
+
+    <p>QUIZ 1:</p>
+    <input type="text" id="input1" placeholder="Insert score"/> 
+    
+    <br>
+
+    <p>QUIZ 2:</p>
+    <input type="text" id="input2" placeholder="Insert score"/> 
+    
+    <br>
+
+    <button type="submit" py-click="compute_average">FIND AVERAGE</button>
+    
+    <br>
+    
+    <div id="output1"></div>
+</body>
+</html>
